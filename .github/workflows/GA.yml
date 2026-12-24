@@ -15,7 +15,8 @@ jobs:
           git clone https://github.com/KavitaBh1176/CI-CD.git
           cd CI-CD
 
-      - name: docker --version    
+      - name: create docker image
         run: |
-          docker --version
-          
+          docker build -t my-image .
+          docker images
+          docker ps
