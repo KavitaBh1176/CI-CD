@@ -13,11 +13,11 @@ jobs:
       - name: git clone
         run: |
           git clone https://github.com/KavitaBh1176/CI-CD.git
-          cd CI-CD
 
       - name: create docker image
         run: |
-          ls -la
+          cd CI-CD
+          ls -l
           docker build -t my-image .
           docker images
           docker ps
