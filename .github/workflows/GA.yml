@@ -6,7 +6,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-
-    steps:
-      - name: Addition
-        run: expr 5 + 10
+     steps:
+      -name: git clone
+       run: git clone https://github.com/KavitaBh1176/CI-CD.git
