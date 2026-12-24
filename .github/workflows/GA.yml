@@ -1,7 +1,9 @@
 name: CI Pipeline
 
 on:
-  workflow_dispatch:
+  push:
+    branches: [ main]
+
 
 jobs:
   build:
@@ -9,7 +11,11 @@ jobs:
 
     steps:
       - name: git clone
-        run: git clone https://github.com/KavitaBh1176/CI-CD.git
+        run: |
+          git clone https://github.com/KavitaBh1176/CI-CD.git
+          cd CI-CD
 
-      - name: verify git clone
-        run: ls -la CI-CD
+      - name: docker --version    
+        run: |
+          docker --version
+          
