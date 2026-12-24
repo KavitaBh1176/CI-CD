@@ -17,6 +17,7 @@ jobs:
 
       - name: create docker image
         run: |
+          ls -la
           docker build -t my-image .
           docker images
           docker ps
